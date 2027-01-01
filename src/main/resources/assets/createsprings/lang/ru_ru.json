@@ -12,7 +12,7 @@
   "advancement.createsprings.pse_dash": "Двойной прыжок",
   "advancement.createsprings.pse_dash.desc": "Включите паровой рывок во время парового рывка\n§7(Hidden Advancement)",
   "advancement.createsprings.root": "Добро пожаловать в Create Springs",
-  "advancement.createsprings.root.desc": "",
+  "advancement.createsprings.root.desc": " пружин",
   "advancement.createsprings.spring": "Пружина",
   "advancement.createsprings.spring.desc": "Создайте пружину",
   "advancement.createsprings.spring_age": "Пружинный век",
@@ -26,7 +26,6 @@
   "block.createsprings.molten_spring_alloy": "Расплавленный пружинный сплав",
   "block.createsprings.spring_alloy_casing": "Корпус из пружинного сплава",
   "block.createsprings.spring_catapult": "Пружинная катапульта",
-
   "createsprings.ponder.catapult.header": "Передача предметов с помощью пружинной катапульты",
   "createsprings.ponder.catapult.text_1": "ПКМ крадучись на блок с Пружинной катапультой в руках чтобы выбрать её цель",
   "createsprings.ponder.catapult.text_2": "Установленная катапульта теперь будет запускать предметы в выбранную цель",
@@ -34,17 +33,14 @@
   "createsprings.ponder.catapult.text_4": "Если цель не выбрана, катапульта не будет ничего делать",
   "createsprings.ponder.catapult.text_5": "Попадание предметов на катапульту вызывает срабатывание",
   "createsprings.ponder.catapult.text_6": "Предоставьте вращение чтобы зарядить её",
-
   "createsprings.ponder.catapult_second_target.header": "Типами целей пружинной катапульты",
   "createsprings.ponder.catapult_second_target.text_1": "ПКМ крадучись на блок с Пружинной катапультой в руках чтобы выбрать её Первую цель",
   "createsprings.ponder.catapult_second_target.text_2": "ПКМ крадучись ещё раз на блок с Пружинной катапультой в руках чтобы выбрать её Вторую цель",
   "createsprings.ponder.catapult_second_target.text_3": "После получения предметов от других катапульт или срабатывания, катапульта будет менять цели",
-
   "createsprings.ponder.explosion.header": "Взрывная зарядка пружин",
   "createsprings.ponder.explosion.text_1": "Когда взрыв происходит возле пружины, она получает немного заряда",
   "createsprings.ponder.explosion.text_2": "Если пружина не направлена на взыв, она взрывается",
   "createsprings.ponder.explosion.text_3": "пружина зарядится даже если взрыв произошёл в воде",
-
   "createsprings.ponder.kinetic_interface.header": "Кинетический интерфейс",
   "createsprings.ponder.kinetic_interface.text_1": "К пружинам на штуковинах трудно получить доступ",
   "createsprings.ponder.kinetic_interface.text_2": "Этот компонент позволяет взаимодействовать с пружинами на штуковинах без необходимости остановки",
@@ -52,16 +48,13 @@
   "createsprings.ponder.kinetic_interface.text_4": "При соединении интерфейс будет представлять собой ВСЕ пружины и большие пружины на штуковине",
   "createsprings.ponder.kinetic_interface.text_5": "Если к интерфейсу подвести вращение, он будет заряжать пружины на штуковине",
   "createsprings.ponder.kinetic_interface.text_6": "Если запитать интерфейс, он будет разряжать пружины на штуковине генерируя энергию",
-
   "createsprings.ponder.large_spring.header": "Сборка больших пружин",
   "createsprings.ponder.large_spring.text_1": "Чтобы собрать большую пружину, сначала соберите квадрат 3*3 из колец большой пружины",
   "createsprings.ponder.large_spring.text_2": "Все кольца должны смотреть в одну сторону",
   "createsprings.ponder.large_spring.text_3": "Добавьте полые квадраты 3*3, чтобы сделать пружину длиннее",
   "createsprings.ponder.large_spring.text_4": "Закончите первый слой",
-
   "createsprings.ponder.spring.header": "Накапливаем кинетическую энергию используя пружины",
   "createsprings.ponder.springsplash.header": "Используем кинетическую энергию в пружинах",
-
   "createsprings.pse.tooltip.overdrive": "Когда _форсаж_ включен портативный двигатель будет работать с максимальной отдачей в любом режиме, но _давление_ будет _расти_, Когда _давление_ достигает _100_ двигатель _взрывается_",
   "createsprings.pse.tooltip.overdrive2": "Вы сможете выполнить _паровой рывок_ или _паровой выброс_ если чтобы снизить _давление_, но это временная мера",
   "createsprings.pse.tooltip.water": "Когда в двигателе нет _воды_, он попытается найти _ведро воды_ в инвентаре если ведро _найдено_ внутренний _бак_ будет _заполнен_ а ведро _не потратится_",
@@ -78,24 +71,20 @@
   "entity.createsprings.hat": "Шляпа",
   "entity.createsprings.sus_package": "Картонная коробка",
   "fluid.createsprings.molten_spring_alloy": "Расплавленный пружинный сплав",
-
   "item.createsprings.explosion_chamber.tooltip.behaviour1": "Заряжает _пружину_",
   "item.createsprings.explosion_chamber.tooltip.condition1": "ПКМ с пружиной и взрывным веществом в камере",
   "item.createsprings.explosion_chamber.tooltip.behaviour2": "Кладёт вещество внутрь",
   "item.createsprings.explosion_chamber.tooltip.condition2": "если взрывное вещество стакнуто на камере",
   "item.createsprings.explosion_chamber.tooltip.summary": "Прочная _камера_ для взрывной _зарядки пружин_",
-
   "item.createsprings.hat.tooltip.summary": "Шляпа которую можно _поставить на землю_ ,также способна хранить _1 стак предметов_. Если внутрь положить _инженерные очки_ будет работать как _инженерные очки_",
   "item.createsprings.incomplete_punchcard": "Незаконченная перфокарта",
   "item.createsprings.molten_spring_alloy_bucket": "Расплавленный пружинный сплав",
-
   "createsprings.boiler.pressure": "Давление",
   "createsprings.boiler.colorant": "Охлаждение",
   "createsprings.boiler.over_heat": "Перегрев",
   "createsprings.boiler.owerdrive": "Форсаж",
   "createsprings.boiler.owerdrive_su": "с помощью разгона",
   "createsprings.boiler.status": "Статус котла:",
-
   "item.createsprings.portative_steam_engine": "Портативный паровой двигатель",
   "item.createsprings.portative_steam_engine.tooltip.behaviour1": "Открывает интерфейс двигателя где можно _Выбрать режим работы_, переключить _Форсаж_ или добавить _Топливо_",
   "item.createsprings.portative_steam_engine.tooltip.behaviour2": "Переключает _Форсаж_ на лету",
@@ -106,20 +95,14 @@
   "item.createsprings.portative_steam_engine.tooltip.condition3": "При нажатии G",
   "item.createsprings.portative_steam_engine.tooltip.condition4": "При нажатии V",
   "item.createsprings.portative_steam_engine.tooltip.summary": "Маломощный _Паровой двигатель_, способен _заряжать инструменты_, _освещать путь_ ,а также _защищать и ускорять игроков_",
-
   "item.createsprings.broken_portative_steam_engine.tooltip.summary": "_Механизм_ который стал жертвой неправильных _условий использования_, несмотря на повреждения _подлежит починке_",
-
   "item.createsprings.punchcard.tooltip.behaviour1": "Открывает _меню перфокарты_",
   "item.createsprings.punchcard.tooltip.behaviour2": "Если перфокарта находится в инструменте и _ждёт активации_ ,следующая инструкция будет выполненна _моментально_",
-  "item.createsprings.punchcard.tooltip.condition1": "При ПКМ крадучись",
-  "item.createsprings.punchcard.tooltip.condition2": "При нажатии TAB",
-  "item.createsprings.punchcard.tooltip.condition2": "Когда стакнута на подходящем инструменте",
   "item.createsprings.punchcard.tooltip.condition1": "_кладёт_ перфокарту в инструмент",
+  "item.createsprings.punchcard.tooltip.condition2": "Когда стакнута на подходящем инструменте",
   "item.createsprings.punchcard.tooltip.summary": "Способна _программировать_ некоторые инструменты, может вмещать небольшое количество команд",
   "item.createsprings.punchcard.tooltip.condition3": "Когда стакнута на инструменте",
   "item.createsprings.punchcard.tooltip.behaviour3": "_кладёт_ перфокарту в инструмент",
-
-
   "item.createsprings.spring.tooltip.summary": "В форме _предмета_, имея _заряд_ может _откидывать_ сущности",
   "item.createsprings.spring.tooltip.condition1": "При ПКМ на _блоке_",
   "item.createsprings.spring.tooltip.behaviour1": "_Откинет_ игрока держащего предмет в _обратную_ сторону",
@@ -127,11 +110,9 @@
   "item.createsprings.spring.tooltip.behaviour2": "_Откинет_ сущность",
   "item.createsprings.spring.tooltip.condition3": "При приземлении",
   "item.createsprings.spring.tooltip.behaviour3": "если игрок _держит_ пружину, то она _преобразует_ часть урона в _заряд_ тем самым _смягчая_ посадку",
-
   "item.createsprings.spring_base.tooltip.behaviour1": "Кладёт внутрь _пружину_",
   "item.createsprings.spring_base.tooltip.condition1": "Когда пружина стакнута на инструменте",
   "item.createsprings.spring_base.tooltip.summary": "_База_ для пружинных инструментов, вмещает до _2 пружин_. Чтобы _трансформировать в инструмент_ положите внутрь _модификатор_",
-
   "item.createsprings.spring_drill.tooltip.behaviour1": "Увеличивает _скорость_ инструмента",
   "item.createsprings.spring_drill.tooltip.behaviour2": "Моментально _разряжает_ пружины в инструменте _преобразуя заряд_ достигая _запредельных значений_ скорости",
   "item.createsprings.spring_drill.tooltip.condition1": "ПКМ",
@@ -139,7 +120,6 @@
   "item.createsprings.spring_base.tooltip.behaviour3": "Кладёт внутрь _пружину_",
   "item.createsprings.spring_base.tooltip.condition3": "Когда пружина стакнута на инструменте",
   "item.createsprings.spring_drill.tooltip.summary": "Бур работающий на пружинной тяге вмещает до _2 пружин_. _Скорость_ бурения зависит от _скорости инструмента_",
-
   "item.createsprings.spring_fan": "Пружинный вентилятор",
   "item.createsprings.spring_fan.tooltip.behaviour1": "Увеличивает _скорость_ инструмента",
   "item.createsprings.spring_fan.tooltip.behaviour2": "Моментально _разряжает_ пружины в инструменте _преобразуя заряд_ достигая _запредельных значений_ скорости",
@@ -148,7 +128,6 @@
   "item.createsprings.spring_fan.tooltip.behaviour3": "Кладёт внутрь _пружину_",
   "item.createsprings.spring_fan.tooltip.condition3": "Когда пружина стакнута на инструменте",
   "item.createsprings.spring_fan.tooltip.summary": "Портативный _вентилятор_ работающий на пружинной тяге, вмещает до _2 пружин_ притягивает или отталкивает _сущности_ от игрока, _направление_ меняется при нажатии _SHIFT_, работает на _элитрах_",
-
   "item.createsprings.spring_launcher.tooltip.behaviour1": "Выпускает _пружину_ которая, _самонаводиться_ при _отскоке_ от блока или сущности",
   "item.createsprings.spring_launcher.tooltip.behaviour2": "Выпускает _блок пружинного сплава_ который _взрывается_ при приземлении",
   "item.createsprings.spring_launcher.tooltip.condition1": "ПКМ c пружинами в арбалете",
@@ -156,9 +135,7 @@
   "item.createsprings.spring_launcher.tooltip.behaviour3": "Кладёт внутрь _пружину_",
   "item.createsprings.spring_launcher.tooltip.condition3": "Когда пружина стакнута на инструменте",
   "item.createsprings.spring_launcher.tooltip.summary": "_Мощный_ арбалет, может стрелять _пружинами_, либо _блоками пружинного сплава_, Можно добавить _прицел_ стакнув _подзорную трубу_ на иснтрументе",
-
   "item.createsprings.spring_projectile": "Летящая пружина",
-
   "item.createsprings.spring_saw.tooltip.behaviour1": "Увеличивает _скорость_ инструмента",
   "item.createsprings.spring_saw.tooltip.behaviour2": "Моментально _разряжает_ пружины в инструменте _преобразуя заряд_ достигая _запредельных значений_ скорости",
   "item.createsprings.spring_saw.tooltip.condition1": "ПКМ",
@@ -166,7 +143,6 @@
   "item.createsprings.spring_saw.tooltip.behaviour3": "Кладёт внутрь _пружину_",
   "item.createsprings.spring_saw.tooltip.condition3": "Когда пружина стакнута на инструменте",
   "item.createsprings.spring_saw.tooltip.summary": "Пила работающая на пружинной тяге, вмещает до _2 пружин_. _Скорость_ добычи зависит от _скорости инструмента_",
-
   "item.createsprings.spring_shove.tooltip.behaviour1": "увеличивает _скорость_ инструмента",
   "item.createsprings.spring_shove.tooltip.behaviour2": "моментально _разряжает_ пружины в инструменте _преобразуя заряд_ достигая _запредельных значений_ скорости",
   "item.createsprings.spring_shove.tooltip.condition1": "ПКМ",
@@ -174,16 +150,13 @@
   "item.createsprings.spring_shove.tooltip.behaviour3": "Кладёт внутрь _пружину_",
   "item.createsprings.spring_shove.tooltip.condition3": "Когда пружина стакнута на инструменте",
   "item.createsprings.spring_shove.tooltip.summary": "инструмент работающий на пружинной тяге вмещает до _2 пружин_, _скорость_ добычи зависит от _скорости инструмента_",
-
   "item.createsprings.sus_package.tooltip.summary": "Эта, на первый взгляд обычная коробка, при _падении_ с высоты или _разрушении_ выпускает _пружину_ которая, _целится в ближайшую сущность_ при _отскоке_ от блока или сущности",
-
   "createsprings.pse.tooltip.cur_mode": "Текущий режим работы двигателя:",
   "createsprings.pse.tooltip.0": "Обогрев",
   "createsprings.pse.tooltip.1": "Зарядка предмета в руке",
   "createsprings.pse.tooltip.2": "Поддерживание скорости пружинных инструментов",
   "createsprings.pse.tooltip.4": "Зарядка баллонов в инвентаре",
   "createsprings.pse.tooltip.5": "Ускорение пружинных инструментов",
-
   "item.createsprings.spring_alloy": "Пружинный сплав",
   "item.createsprings.spring_alloy_nugget": "Кусочек пружинного сплава",
   "item.createsprings.spring_alloy_sheet": "Лист пружинного сплава",
@@ -195,7 +168,6 @@
   "item.createsprings.spring_shove": "Пружинная лопата",
   "item.createsprings.explosion_chamber": "Взрывная камера",
   "item.createsprings.hat": "Шляпа",
-
   "block.createsprings.obsidian_plate": "Обсидиановая пластина",
   "block.createsprings.spring_alloy_block": "Блок пружинного сплава",
   "block.createsprings.unfinished_spring": "Незаконченная пружина",
@@ -206,17 +178,13 @@
   "block.createsprings.filled_andesite_mold": "Заполненный корпус для отливки",
   "block.createsprings.large_spring_coil": "Кольцо большой пружины",
   "item.createsprings.broken_portative_steam_engine": "Сломанный портативный паровой двигатель",
-
   "creativetab.create_springs_main_tab": "Create springs",
-
   "createsprings.recipe.casting": "Отливка",
-
   "createsprings.recipe.welding": "Сварка",
   "createsprings.recipe.speed": "Скорость обработки %s",
   "createsprings.speed.fast": "быстрая",
   "createsprings.speed.normal": "обычная",
   "createsprings.speed.slow": "медленная",
-
   "create.spring.saved": "Заряд:",
   "create.spring.len": "Длина:",
   "create.spring.su": "ен-секунд",
@@ -227,7 +195,6 @@
   "create.createsprings.splash_mode": "Режим всплеска:",
   "createsprings.on": "Вкл",
   "createsprings.off": "Выкл",
-
   "createsprings.punchcard.executor.title": "Исполнители:",
   "createsprings.punchcard.action.title": "Инструкция:",
   "createsprings.punchcard.name": "Название:",
@@ -240,28 +207,23 @@
   "createsprings.punchcard.push_off": "Оттолкнуться от блока",
   "createsprings.punchcard.wait": "выполнять каждые(тиков):",
   "createsprings.punchcard.waitForSelected": "Ждать пока предмет не будет выбран",
-
   "create.spring.stopped": "Похоже что пружина не может двигаться дальше, из за не ломаемых блоков",
-
   "death.attack.createsprings.spring_box": "%1$s не пережил распаковку",
   "death.attack.createsprings.spring_box.player": "%1$s не пережил распаковку",
   "death.attack.createsprings.spring": "%1$s столкнулся с пружиной",
   "death.attack.createsprings.spring.player": "%1$s столкнулся с пружиной",
   "death.attack.createsprings.pse": "%1$s взорвал бойлер",
   "death.attack.createsprings.spring.pse": "%1$s взорвал бойлер",
-
   "createsprings.pse.boost": "Давление: ",
   "createsprings.pse.dash": "Паровой рывок: ",
   "createsprings.pse.release": "Паровой выброс: ",
   "createsprings.pse.fuel_usage": "Использует топливо как: ",
   "createsprings.pse.furnace": " Печек",
-
   "createsprings.ponder.spring.text_1": "Пружины способны накапливать кинетическую энергию при вращении",
   "createsprings.ponder.spring.text_2": "Направление вращения не имеет значения",
   "createsprings.ponder.spring.text_3": "При активации пружина будет отдавать накопленную кинетическую энергию",
   "createsprings.ponder.spring.text_4": "Скорость пружины зависит от уровня сигнала",
   "createsprings.ponder.spring.text_5": "Скорость зарядки/разрядки, можно изменить, настроив жёсткость пружины",
-
   "createsprings.ponder.springsplash.text_1": "Кликните крюком по пружине, чтобы перевести её в режим всплеска",
   "createsprings.ponder.springsplash.text_2": "Вы можете убрать крюк, кликнув пустой рукой",
   "createsprings.ponder.springsplash.text_3": "В режиме всплеска пружины моментально отдают накопленную энергию",
@@ -269,31 +231,26 @@
   "createsprings.ponder.springsplash.text_5": "Также пружины способны ломать блоки",
   "createsprings.ponder.springsplash.text_6": "Прочные блоки требую больше заряда для разрушения",
   "createsprings.ponder.springsplash.text_7": "Пружины не ломают кинетические механизмы и нажимные плиты",
-
   "key.createsprings.activate_punchcard": "Активировать перфокарту",
   "key.createsprings.pse_boost": "Переключит форсаж",
   "key.createsprings.pse_dash": "Паровой рывок",
   "key.createsprings.pse_open": "Открыть портативный паровой двигатель",
   "advancement.createsprings.programmer": "Программист ",
   "advancement.createsprings.programmer.desc": "Запрограммируйте перфокарту",
-  "key.categories.createsprings": "Create: Springs",
+  "key.categories.createsprings": "Create springs",
   "tooltip.springstuf.saved": "Запасено:",
   "tooltip.springstuf.speed": "Скорость: ",
-
   "advancement.createsprings.pea_shooter": "Горохострел ",
   "advancement.createsprings.pea_shooter.desc": "Автоматизируйте картофельную пушку",
   "advancement.createsprings.spring_trap": "Спрингтрап ",
   "advancement.createsprings.spring_trap.desc": "Разместите подозрительную коробку",
-
   "createsprings.pse.tooltip.overdrive_button": "Эта кнопка включает форсаж",
   "createsprings.pse.tooltip.fuel": "слот для _топлива_, вы можете положить сюда любые _сгораемые_ предметы",
   "tooltip.springstuf.createsprings.no_modifires": "Стакните пружину или модификатор на инструменте",
-
   "createsprings.punchcard.slim": "Конец",
   "tooltip.springstuf.modifiers": "Содержит:",
   "tooltip.springstuf.needsprings1": "может принимать до: ",
   "tooltip.springstuf.needsprings2": " пружин",
-
   "createsprings.display_source.spring.progress_bar": "Полоса прогресса",
   "createsprings.display_source.spring.precent": "Процент заряда",
   "createsprings.display_source.spring.stored": "Заряд",
@@ -303,27 +260,21 @@
   "createsprings.display_source.spring.max_len": "Максимальная длинна",
   "createsprings.display_source.spring.stress": "Нагрузка",
   "createsprings.display_source.spring.gen": "Выработка",
-
   "createsprings.display_source.spring": "Пружина",
   "createsprings.display_source.spring.display": "Отображаемая информация:",
   "createsprings.display_source.large_spring": "Большая пружина",
-
   "createsprings.spring_catapult.target_set": "Установленна первая цель",
   "createsprings.spring_catapult.target2_set": "Установленна вторая цель",
   "createsprings.spring_catapult.target_cleared": "Цели очищены",
-
   "block.createsprings.analog_toggle_latch": "Аналоговая защёлка",
-
   "block.createsprings.cut_spring_alloy": "Резной пружинный сплав",
   "block.createsprings.cut_spring_alloy.summary": "Декоративный пружинный сплав",
   "block.createsprings.cut_spring_alloy.tooltip.behaviour1": "Смягчает урон от падения",
   "block.createsprings.cut_spring_alloy.tooltip.condition1": "При приземлении на блок",
-
   "block.createsprings.industrial_spring_alloy": "Индустриальный пружинный сплав",
   "block.createsprings.industrial_spring_alloy.summary": "Декоративный пружинный сплав",
   "block.createsprings.industrial_spring_alloy.tooltip.behaviour1": "Смягчает урон от падения",
   "block.createsprings.industrial_spring_alloy.tooltip.condition1": "При приземлении на блок",
-
   "block.createsprings.spring.tooltip.behaviour1": "_Откинет_ игрока держащего предмет в _обратную_ сторону",
   "block.createsprings.spring.tooltip.behaviour2": "_Откинет_ сущность",
   "block.createsprings.spring.tooltip.behaviour3": "если игрок _держит_ пружину, то она _преобразовывает_ часть урона в _заряд_, тем самым _смягчая_ посадку",
@@ -331,7 +282,6 @@
   "block.createsprings.spring.tooltip.condition2": "При ПКМ на _сущности_",
   "block.createsprings.spring.tooltip.condition3": "При приземлении",
   "block.createsprings.spring.tooltip.summary": "В форме _предмета_, имея _заряд_ может _откидывать_ сущности",
-
   "createsprings.ponder.analog_latch.header": "Использование аналоговой защёлки",
   "createsprings.ponder.analog_latch.text_1": "Аналоговая защёлка выдаёт выбранный редстоун-сигнал при активации",
   "createsprings.ponder.analog_latch.text_2": "Настройте сигнал используя панель на блоке",
@@ -340,16 +290,12 @@
   "createsprings.ponder.analog_latch.text_5": "При клике на блок аналоговая защёлка переключается в обратный режим",
   "createsprings.ponder.analog_latch.text_6": "Сила сигнала: 0",
   "createsprings.ponder.analog_latch.text_7": "Сила сигнала: 4",
-
   "entity.createsprings.bouncy_item": "Прыгучий предмет",
   "item.createsprings.spring_alloy.tooltip.summary": "Невероятно _упругий_ материал, устойчив к _взрывам_, имеет низкую температуру плавления",
-
   "create.spring.saved.minutes": "ЕН-Минут",
   "create.spring.saved.hours": "ЕН-Часов",
-
   "block.createsprings.cut_spring_alloy.tooltip.summary": "_Декоративный_ пружинный сплав, _устойчив_ к взрывам",
   "block.createsprings.industrial_spring_alloy.tooltip.summary": "_Декоративный_ пружинный сплав, _устойчив_ к взрывам",
-
   "createsprings.ponder.spring_sable.header": "Совместимость с Sable(Create Aeronautics)",
   "createsprings.ponder.spring_sable.text_1": "Этот контент доступен только если Sable(Create Aeronautics) установлен",
   "createsprings.ponder.spring_sable.text_2": "В режиме всплеска пружины способны отстреливать физические конструкции",
@@ -357,34 +303,26 @@
   "createsprings.ponder.spring_sable.text_4": "Одинаковый импульс применяется к обоим физическим конструкциям",
   "createsprings.ponder.spring_sable.text_5": "На физической конструкции, пружина может отсоединять блоки и отстреливать их",
   "createsprings.ponder.spring_sable.text_6": "Если пружина сталкивается с достаточной скоростью, она активируется",
-
   "block.createsprings.obsidian_plate.tooltip.summary": "_Надёжная защита_ ваших построек от _взрывов_",
   "block.createsprings.obsidian_slab.tooltip.summary": "Прочная, устойчивая к взрывам плита",
-
   "block.createsprings.spring_alloy_block.tooltip.behaviour1": "_Смягчает_ урон от падения",
   "block.createsprings.spring_alloy_block.tooltip.condition1": "При приземлении на блок",
   "block.createsprings.spring_alloy_block.tooltip.summary": "_пружинный сплав_ в форме блока",
-
   "block.createsprings.spring_alloy_casing.tooltip.behaviour1": "_Смягчает_ урон от падения",
   "block.createsprings.spring_alloy_casing.tooltip.condition1": "При приземлении на блок",
   "block.createsprings.spring_alloy_casing.tooltip.summary": "_Корпус_ для механизмов использующих свойства _пружинного сплава_",
-
   "createsprings.ponder.spring.text_6": "По стандарту, пружина автоматически регулирует жёсткость для максимальной эффективности",
-
   "createsprings.punchcard.tooltip.action": "тут вы можете _выбрать_ инструкции которые будут _выполнять инструменты_, первая инструкция это всегда _условие_ при котором перфокарта будет _активирована_",
   "createsprings.punchcard.tooltip.executor": "тут вы можете _выбрать_ инструмент который будет _исполнять_ перфокарту, некоторые инструменты имеют _особые возможности_ которые могут быть _активированы перфокартой_",
-
   "createsprings.tooltip.action": "Инструкции",
   "createsprings.tooltip.executor": "Исполнители",
   "createsprings.tooltip.fuel": "топливо",
   "createsprings.tooltip.level": "информация",
   "createsprings.tooltip.overdrive": "Форсаж",
   "createsprings.tooltip.water": "вода",
-
   "item.createsprings.molten_spring_alloy_bucket.tooltip.behaviour1": "Образует _гладкий камень_",
   "item.createsprings.molten_spring_alloy_bucket.tooltip.condition1": "При контакте с водой",
   "item.createsprings.molten_spring_alloy_bucket.tooltip.summary": "_вязкая_, горячая, густая жидкость с металлическим блеском, странно, но она _не обжигает_",
-
   "createsprings.ponder.welding.header": "Сварка трением",
   "createsprings.ponder.welding.text_1": "Сварка трением это новый способ обработки блоков",
   "createsprings.ponder.welding.text_2": "Когда пространство между сварщиками заполнено, и они вращаются достаточно быстро, сварка начинается",
@@ -392,9 +330,10 @@
   "createsprings.ponder.welding.text_4": "Разница скоростей: 0",
   "createsprings.ponder.welding.text_5": "Разница скоростей: 64",
   "createsprings.ponder.welding.text_6": "Разница скоростей: 128",
-
   "createsprings.ponder.large_spring_speed.header": "Использование больших пружин",
   "createsprings.ponder.large_spring_speed.text_1": "Если любой блок структуры будет запитан редстоун-сигналом, то она начнёт генерировать силу вращения",
   "createsprings.ponder.large_spring_speed.text_2": "Пружина выдаёт разную скорость вращения в зависимости от редстоун-сигнала",
-  "createsprings.ponder.large_spring_speed.text_3": "Нажмите ПКМ с крюком в руке по центральному блоку первого слоя пружины для возведения в режим всплеска"
+  "createsprings.ponder.large_spring_speed.text_3": "Нажмите ПКМ с крюком в руке по центральному блоку первого слоя пружины для возведения в режим всплеска",
+  "item.createsprings.unfinished_obsidian_plate": "Неоконченная обсидиановая плита",
+  "key.createsprings.pse_release": "Steam выпустили"
 }
